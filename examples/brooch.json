@@ -1,0 +1,14 @@
+{
+  "product": "Брошь из дерева",
+  "currency": "RUB",
+  "batch_size": 4,
+  "materials": [
+    {"name": "Заготовка", "purchase_price": 600, "purchase_quantity": 6, "used_per_unit": 1, "waste_percent": 5},
+    {"name": "Лак", "purchase_price": 300, "purchase_quantity": 100, "used_per_unit": 8}
+  ],
+  "labor": {"hours_per_unit": 0.5, "hourly_rate": 700},
+  "packaging_per_unit": 25,
+  "overhead_percent": 10,
+  "price_strategy": "margin",
+  "target_percent": 40
+}
